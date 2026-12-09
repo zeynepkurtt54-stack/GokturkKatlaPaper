@@ -1,0 +1,10 @@
+name: GokturkKatlaPaper
+version: 1.0.0
+main: com.gokturk.katla.GokturkKatlaPlugin
+api-version: '1.21.11'
+author: Gokturk
+commands:
+  katla:
+    description: Esya katlama carkini acar.
+    usage: /katla
+    
